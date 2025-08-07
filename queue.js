@@ -66,3 +66,5 @@ class Queue {
     return this.#storage.length;
   }
 }
+
+export default Queue;

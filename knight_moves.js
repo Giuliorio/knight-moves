@@ -1,3 +1,5 @@
+import Queue from './queue';
+
 /**
  * All possible relative moves a knight can make on a chessboard.
  * Each move is represented as a 2D vector [dx, dy],
