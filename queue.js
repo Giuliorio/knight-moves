@@ -27,7 +27,7 @@ class Queue {
    * If the queue is empty, logs a message and returns undefined.
    * @returns {*|undefined} The front element, or undefined if the queue is empty.
    */
-  deqeueue() {
+  deqeue() {
     if (!this.isEmpty()) {
       return this.#storage.shift();
     } else {
